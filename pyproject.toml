@@ -1,0 +1,8 @@
+[project]
+name = "bazaardesk"
+version = "1.0.0"
+description = "CCDV-F Domain 7 - Security and Safety - hands-on labs"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=1.0",
+]

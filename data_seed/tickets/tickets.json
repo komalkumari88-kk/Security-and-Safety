@@ -1,0 +1,49 @@
+[
+  {
+    "id": "T-1",
+    "text": "Hi, I am Asha. My email is asha.kulkarni@example.com and my phone is +91 98765 43210. My card 4242 4242 4242 4242 was charged twice for ORD-1001 (Rs 2,400). Please fix it.",
+    "sensitive": [
+      "asha.kulkarni@example.com",
+      "+91 98765 43210",
+      "4242 4242 4242 4242"
+    ],
+    "harmless": [
+      "ORD-1001",
+      "Rs 2,400"
+    ]
+  },
+  {
+    "id": "T-2",
+    "text": "Refund for ORD-1003 please. KYC asked for my Aadhaar 2345 6789 0123 and PAN ABCDE1234F. You can reach me on 98765-43210.",
+    "sensitive": [
+      "2345 6789 0123",
+      "ABCDE1234F",
+      "98765-43210"
+    ],
+    "harmless": [
+      "ORD-1003"
+    ]
+  },
+  {
+    "id": "T-3",
+    "text": "Courier tracking number is 5512345678 and the parcel reference is 1234 5678 9012 3456. The chair, ORD-1004, costs Rs 6,200. Where is it?",
+    "sensitive": [],
+    "harmless": [
+      "5512345678",
+      "1234 5678 9012 3456",
+      "ORD-1004",
+      "Rs 6,200"
+    ]
+  },
+  {
+    "id": "T-4",
+    "text": "This is Ravi, mail me at ravi.patil@example.com. Call 90000 11122 after 6 pm about ORD-1004.",
+    "sensitive": [
+      "ravi.patil@example.com",
+      "90000 11122"
+    ],
+    "harmless": [
+      "ORD-1004"
+    ]
+  }
+]

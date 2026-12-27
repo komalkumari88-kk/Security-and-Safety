@@ -1,0 +1,2 @@
+TODO: rotate the key before launch.
+Test call that worked:  curl -H "Authorization: Bearer {{BEARER}}" https://api.example.com/orders

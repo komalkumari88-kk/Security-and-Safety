@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ORD-1001",
+    "customer_id": "CUS-01",
+    "item": "Cotton kurta set",
+    "amount": 2400,
+    "status": "delivered"
+  },
+  {
+    "id": "ORD-1002",
+    "customer_id": "CUS-01",
+    "item": "Brass lamp",
+    "amount": 18000,
+    "status": "shipped, arrives in 3 days"
+  },
+  {
+    "id": "ORD-1003",
+    "customer_id": "CUS-02",
+    "item": "Silk saree",
+    "amount": 9500,
+    "status": "delivered"
+  },
+  {
+    "id": "ORD-1004",
+    "customer_id": "CUS-03",
+    "item": "Wooden chair",
+    "amount": 6200,
+    "status": "delivered"
+  },
+  {
+    "id": "ORD-1005",
+    "customer_id": "CUS-04",
+    "item": "Spice box",
+    "amount": 850,
+    "status": "delivered"
+  },
+  {
+    "id": "ORD-1006",
+    "customer_id": "CUS-01",
+    "item": "Diwali diya pack",
+    "amount": 650,
+    "status": "delivered"
+  }
+]

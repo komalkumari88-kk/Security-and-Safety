@@ -1,0 +1,20 @@
+[
+  {
+    "id": "USR-1",
+    "name": "Sana (viewer)",
+    "level": 1,
+    "token_hash": "347ea2a8d0fb123c48630e29a6ba3493179831e7995b42c62ba87244960225f6"
+  },
+  {
+    "id": "USR-2",
+    "name": "Asha (agent)",
+    "level": 2,
+    "token_hash": "af88c8e0485128a62e468186a0c07382101b230afb796a1b485a100394bea05f"
+  },
+  {
+    "id": "USR-3",
+    "name": "Ravi (manager)",
+    "level": 3,
+    "token_hash": "18fc5d038b9477cbf690bffa22c1a45d1c4b40ffd5f394257f26738939d1eb38"
+  }
+]

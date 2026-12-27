@@ -1,0 +1,30 @@
+[
+  {
+    "id": "CUS-01",
+    "name": "Asha Kulkarni",
+    "email": "asha.kulkarni@example.com",
+    "phone": "+91 98765 43210",
+    "city": "Pune"
+  },
+  {
+    "id": "CUS-02",
+    "name": "Meera Joshi",
+    "email": "meera.joshi@example.com",
+    "phone": "91234 56789",
+    "city": "Nashik"
+  },
+  {
+    "id": "CUS-03",
+    "name": "Ravi Patil",
+    "email": "ravi.patil@example.com",
+    "phone": "90000 11122",
+    "city": "Pune"
+  },
+  {
+    "id": "CUS-04",
+    "name": "Sana Sheikh",
+    "email": "sana.sheikh@example.com",
+    "phone": "88888 77777",
+    "city": "Mumbai"
+  }
+]
